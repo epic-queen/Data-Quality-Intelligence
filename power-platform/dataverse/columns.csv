@@ -1,0 +1,104 @@
+Table,Display Name,Type,Required,Notes
+DQI Dataset,Dataset Number,Autonumber,Yes,DQI-DS-{SEQNUM:00000}
+DQI Dataset,Dataset Name,Text 200,Yes,Primary name
+DQI Dataset,Dataset Type,Choice,Yes,Customer Master for MVP
+DQI Dataset,Data Domain,Choice,Yes,Enable Customer initially
+DQI Dataset,Source System,Text 100,No,
+DQI Dataset,Business Owner,Lookup User,Yes,
+DQI Dataset,Data Steward,Lookup User or Team,No,
+DQI Dataset,Data File,File,Yes to submit,Validate .csv in app
+DQI Dataset,Status,Dataset Status Choice,Yes,Default Draft
+DQI Dataset,Submitted On,Date-time,No,
+DQI Dataset,Processing Started,Date-time,No,
+DQI Dataset,Processing Completed,Date-time,No,
+DQI Dataset,Total Rows,Whole number,No,
+DQI Dataset,Valid Rows,Whole number,No,
+DQI Dataset,Issue Count,Whole number,No,Automatic issues
+DQI Dataset,Critical Issue Count,Whole number,No,
+DQI Dataset,Quality Score,Decimal 0-100,No,
+DQI Dataset,Error Summary,Multiline text,No,Safe user message
+DQI Dataset,Correlation ID,Text 80,No,GUID from processing run
+DQI Dataset,Version Label,Text 40,No,
+DQI Data Row,Row Number,Whole number,Yes,CSV line starts at 2
+DQI Data Row,Dataset,Lookup DQI Dataset,Yes,
+DQI Data Row,Customer ID,Text 100,No,
+DQI Data Row,Customer Name,Text 200,No,
+DQI Data Row,Email,Text 200,No,
+DQI Data Row,Phone,Text 50,No,
+DQI Data Row,Country,Text 100,No,
+DQI Data Row,Owner Email,Text 200,No,
+DQI Data Row,Created Date Text,Text 30,No,Preserve invalid source value
+DQI Data Row,Normalized Customer ID,Text 100,No,trim plus lowercase
+DQI Data Row,Issue Count,Whole number,No,
+DQI Data Row,Is Valid,Yes/No,No,
+DQI Data Row,Raw Line,Multiline text,No,Leave blank when sensitive
+DQI Quality Rule,Rule Code,Text 40,Yes,Alternate key
+DQI Quality Rule,Name,Text 200,Yes,
+DQI Quality Rule,Dataset Type,Choice,Yes,
+DQI Quality Rule,Dimension,Rule Dimension Choice,Yes,
+DQI Quality Rule,Target Field,Text 100,Yes,
+DQI Quality Rule,Rule Type,Rule Type Choice,Yes,
+DQI Quality Rule,Severity,Severity Choice,Yes,
+DQI Quality Rule,Weight,Decimal,Yes,
+DQI Quality Rule,Error Message,Multiline text,Yes,
+DQI Quality Rule,Enabled,Yes/No,Yes,Default Yes
+DQI Quality Rule,Evaluation Order,Whole number,Yes,
+DQI Issue,Issue Number,Autonumber,Yes,DQI-IS-{SEQNUM:000000}
+DQI Issue,Title,Text 250,Yes,Primary name
+DQI Issue,Issue Source,Issue Source Choice,Yes,
+DQI Issue,Dataset,Lookup DQI Dataset,No,Optional for standalone manual issue
+DQI Issue,Data Row,Lookup DQI Data Row,No,Required for row automatic issue
+DQI Issue,Quality Rule,Lookup DQI Quality Rule,No,Required for automatic issue
+DQI Issue,Unique Issue Key,Text 450,No,Alternate key for automatic issues
+DQI Issue,Field Name,Text 100,No,
+DQI Issue,Current Value,Multiline text,No,Mask when sensitive
+DQI Issue,Description,Multiline text,No,
+DQI Issue,Severity,Severity Choice,Yes,
+DQI Issue,Status,Issue Status Choice,Yes,Default New
+DQI Issue,Assigned To,Owner or User/Team Lookup,No,Prefer record owner for security
+DQI Issue,Due Date,Date,No,
+DQI Issue,Resolution Comment,Multiline text,No,Required by app before Resolved
+DQI Issue,Resolved On,Date-time,No,
+DQI Issue,Resolved By,Lookup User,No,
+DQI Issue,Verified On,Date-time,No,
+DQI Issue,Verified By,Lookup User,No,
+DQI Issue,SLA Breached,Yes/No,Yes,Default No
+DQI Issue,First Detected On,Date-time,No,Creation time
+DQI Issue,Closed On,Date-time,No,
+DQI Remediation Action,Issue,Lookup DQI Issue,Yes,
+DQI Remediation Action,Action Type,Text or Choice,Yes,
+DQI Remediation Action,From Status,Issue Status Choice,No,
+DQI Remediation Action,To Status,Issue Status Choice,No,
+DQI Remediation Action,Comment,Multiline text,No,
+DQI Remediation Action,Performed By,Lookup User,Yes,
+DQI Remediation Action,Performed On,Date-time,Yes,
+DQI Data Owner,Owner Email,Text 200,Yes,Alternate key
+DQI Data Owner,Display Name,Text 200,Yes,
+DQI Data Owner,Data Domain,Choice,Yes,
+DQI Data Owner,Default Team,Lookup Team,No,
+DQI Data Owner,Active,Yes/No,Yes,
+DQI Data Owner,Effective From,Date,No,
+DQI Data Owner,Effective To,Date,No,
+DQI Reference Value,List Name,Text 100,Yes,Part of alternate key
+DQI Reference Value,Code,Text 50,Yes,
+DQI Reference Value,Display Value,Text 200,Yes,
+DQI Reference Value,Normalized Value,Text 200,Yes,Part of alternate key
+DQI Reference Value,Active,Yes/No,Yes,
+DQI Reference Value,Sort Order,Whole number,No,
+DQI Duplicate Key,Composite Key,Text 450,Yes,Alternate key
+DQI Duplicate Key,Dataset,Lookup DQI Dataset,Yes,
+DQI Duplicate Key,Normalized Key,Text 100,Yes,
+DQI Duplicate Key,First Data Row,Lookup DQI Data Row,Yes,
+DQI Duplicate Key,Duplicate Flag,Yes/No,Yes,Default No
+DQI Processing Run,Run Number,Autonumber,Yes,DQI-RUN-{SEQNUM:000000}
+DQI Processing Run,Dataset,Lookup DQI Dataset,Yes,
+DQI Processing Run,Correlation ID,Text 80,Yes,
+DQI Processing Run,Status,Processing Run Status Choice,Yes,
+DQI Processing Run,Stage,Text 100,No,
+DQI Processing Run,Started On,Date-time,Yes,
+DQI Processing Run,Ended On,Date-time,No,
+DQI Processing Run,Rows Read,Whole number,No,
+DQI Processing Run,Rows Created,Whole number,No,
+DQI Processing Run,Issues Created,Whole number,No,
+DQI Processing Run,Safe Error,Multiline text,No,
+DQI Processing Run,Technical Error,Multiline text,No,Admin only and secure outputs

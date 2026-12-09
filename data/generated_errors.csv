@@ -1,0 +1,5 @@
+CustomerID,CustomerName,Email,Phone,Country,OwnerEmail,CreatedDate
+C201,Asha Rao,asha@example.com,9876543210,India,steward1@example.com,2026-11-18
+C202,,bad-email,12X,Atlantis,unknown@example.com,2026-12-02
+ c201 ,Duplicate,dup@example.com,9876543210,India,steward1@example.com,2026-11-18
+C204,No Owner,noowner@example.com,,India,,2026-11-18

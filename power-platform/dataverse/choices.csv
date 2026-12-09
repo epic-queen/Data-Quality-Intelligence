@@ -1,0 +1,34 @@
+Choice,Option,Recommended Order
+Dataset Status,Draft,1
+Dataset Status,Submitted,2
+Dataset Status,Processing,3
+Dataset Status,Completed,4
+Dataset Status,Failed,5
+Dataset Status,Archived,6
+Issue Status,New,1
+Issue Status,Assigned,2
+Issue Status,In Progress,3
+Issue Status,Resolved,4
+Issue Status,Rejected,5
+Issue Status,Closed,6
+Severity,Low,1
+Severity,Medium,2
+Severity,High,3
+Severity,Critical,4
+Issue Source,Automatic,1
+Issue Source,Manual,2
+Rule Dimension,Completeness,1
+Rule Dimension,Uniqueness,2
+Rule Dimension,Validity,3
+Rule Dimension,Ownership,4
+Rule Dimension,Timeliness,5
+Rule Type,Required,1
+Rule Type,Duplicate,2
+Rule Type,EmailFormat,3
+Rule Type,PhoneFormat,4
+Rule Type,AllowedValue,5
+Rule Type,Date,6
+Rule Type,OwnerExists,7
+Processing Run Status,Started,1
+Processing Run Status,Succeeded,2
+Processing Run Status,Failed,3

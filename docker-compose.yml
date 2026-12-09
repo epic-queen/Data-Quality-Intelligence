@@ -1,0 +1,10 @@
+services:
+  dqi:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - dqi_data:/app/instance
+    restart: unless-stopped
+volumes:
+  dqi_data:

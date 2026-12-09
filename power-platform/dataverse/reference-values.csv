@@ -1,0 +1,6 @@
+List Name,Code,Display Value,Normalized Value,Active,Sort Order
+Country,IND,India,india,Yes,1
+Country,USA,United States,united states,Yes,2
+Country,GBR,United Kingdom,united kingdom,Yes,3
+Country,DEU,Germany,germany,Yes,4
+Country,AUS,Australia,australia,Yes,5

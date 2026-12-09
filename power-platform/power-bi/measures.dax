@@ -1,0 +1,56 @@
+Datasets =
+DISTINCTCOUNT('DQI Dataset'[Dataset ID])
+
+Rows Checked =
+COUNTROWS('DQI Data Row')
+
+Issues =
+COUNTROWS('DQI Issue')
+
+Open Issues =
+CALCULATE(
+    [Issues],
+    NOT('DQI Issue'[Status] IN {"Closed", "Resolved"})
+)
+
+Critical Open Issues =
+CALCULATE(
+    [Open Issues],
+    'DQI Issue'[Severity] = "Critical"
+)
+
+Overdue Open Issues =
+CALCULATE(
+    [Open Issues],
+    'DQI Issue'[Due Date] < TODAY()
+)
+
+Weighted Quality Score =
+DIVIDE(
+    SUMX(
+        'DQI Dataset',
+        'DQI Dataset'[Quality Score] * 'DQI Dataset'[Total Rows]
+    ),
+    SUM('DQI Dataset'[Total Rows])
+)
+
+Resolution Rate % =
+DIVIDE(
+    CALCULATE(
+        [Issues],
+        'DQI Issue'[Status] IN {"Resolved", "Closed"}
+    ),
+    [Issues]
+)
+
+Run Success Rate % =
+DIVIDE(
+    CALCULATE(COUNTROWS('DQI Processing Run'), 'DQI Processing Run'[Status] = "Succeeded"),
+    COUNTROWS('DQI Processing Run')
+)
+
+Average Resolution Days =
+AVERAGEX(
+    FILTER('DQI Issue', NOT ISBLANK('DQI Issue'[Resolved On])),
+    DATEDIFF('DQI Issue'[First Detected On], 'DQI Issue'[Resolved On], DAY)
+)

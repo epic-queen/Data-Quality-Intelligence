@@ -1,0 +1,25 @@
+Group,Component,Required,Deployment Note
+Foundation,DQI Publisher prefix dqi,Yes,Create once in Development
+Foundation,Data Quality Intelligence Platform solution,Yes,Unmanaged in Dev managed in Test and Production
+Foundation,8 environment variables,Yes,Set current values per environment
+Foundation,Dataverse connection reference,Yes,Rebind after import
+Foundation,Notification connection reference,Optional,Only if notifications enabled
+Data,7 global choices,Yes,Stable option values
+Data,9 Dataverse tables,Yes,Include columns forms views relationships keys
+Data,5 alternate keys,Yes,Wait for Active before tests
+Configuration,9 quality rules,Yes,Seed after solution import
+Configuration,Country reference values,Yes,Seed after import
+Configuration,Real owner mappings,Yes,Replace example addresses
+App,DQI Canvas App,Yes,10 screens including error screen
+Automation,DQI-01 Process Dataset,Yes,Trigger condition and concurrency 1
+Automation,DQI-02 Record Issue Action,Yes,Prevent recursion
+Automation,DQI-03 Daily SLA Monitor,Yes,Approved timezone
+Automation,DQI-04 Manual Recalculate Score,Optional,Add after rule governance
+Automation,DQI-05 Failure Notification,Optional,Safe grouped support notification
+Analytics,Power BI semantic model,Yes,Import mode for MVP
+Analytics,Five report pages,Yes,Reconcile to Dataverse
+Analytics,RLS,Decision required,Test with real users if enabled
+Security,5 custom security roles,Yes,Assign in target environment
+Deployment,Managed solution package,Yes,Export from authorized tenant
+Deployment,Configuration seed export,Yes,Version with release
+Deployment,Smoke test and UAT evidence,Yes,Required before Production

@@ -1,0 +1,9 @@
+Parent,Child,Relationship,Child Lookup,Recommended Behavior
+DQI Dataset,DQI Data Row,1:N,Dataset,Parental/cascade only after retention approval
+DQI Dataset,DQI Issue,1:N,Dataset,Parental/cascade only after retention approval
+DQI Dataset,DQI Processing Run,1:N,Dataset,Parental/cascade only after retention approval
+DQI Dataset,DQI Duplicate Key,1:N,Dataset,Parental/cascade only after retention approval
+DQI Data Row,DQI Issue,1:N,Data Row,Cascade only after retention approval
+DQI Quality Rule,DQI Issue,1:N,Quality Rule,Restrict configuration deletion
+DQI Issue,DQI Remediation Action,1:N,Issue,Cascade acceptable after approval
+DQI Data Row,DQI Duplicate Key,1:N,First Data Row,Restrict or cascade with Dataset

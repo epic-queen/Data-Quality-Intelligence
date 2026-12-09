@@ -1,0 +1,6 @@
+Role,Datasets and Rows,Issues and Actions,Configuration
+DQI Contributor,Create; read own or approved team; update Draft through app,Create manual; read related permitted records,Read active references only
+DQI Steward,Read permitted; no delete,Read and update assigned or team-owned; create actions,Read rules owners references
+DQI Manager,Business-unit or organization read; assign/share as approved,Business-unit or organization read/update; close/reject; no hard delete,Read configuration
+DQI Administrator,Organization privileges required for support,Organization privileges; controlled delete,Create read update deactivate rules owners references
+DQI BI Service,Read-only tables needed by model,Read-only,Read-only relevant dimensions

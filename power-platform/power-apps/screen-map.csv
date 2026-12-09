@@ -1,0 +1,11 @@
+Screen,Audience,Purpose
+scrHome,All,KPI cards my open issues recent datasets navigation
+scrDatasets,Contributor Steward Manager,Delegable dataset search and status filters
+scrDatasetEdit,Contributor,Dataverse Edit Form and File control for Draft intake
+scrDatasetDetail,All permitted,Score counts status rows issues runs and correlation
+scrIssues,Steward Manager,Delegable issue filters and backlog
+scrIssueDetail,Steward Manager,Evidence assignment timeline resolve verify reject
+scrManualIssue,All contributors,Standalone manual issue form
+scrAdminRules,Administrator,Rule catalogue maintenance
+scrAdminOwners,Administrator,Owner and reference maintenance
+scrError,All,Safe message and correlation ID

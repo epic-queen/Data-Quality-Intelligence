@@ -1,0 +1,4 @@
+CustomerID,CustomerName,Email,Phone,Country,OwnerEmail,CreatedDate
+C001,Asha Rao,asha.rao@example.com,+91 9876543210,India,steward1@example.com,2026-11-20
+C002,Liam Smith,liam.smith@example.com,+1 2025550198,United States,manager@example.com,2026-10-15
+C003,Emma Brown,emma.brown@example.com,020 7946 0958,United Kingdom,steward1@example.com,2026-09-01

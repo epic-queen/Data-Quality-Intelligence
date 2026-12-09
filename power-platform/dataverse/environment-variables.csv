@@ -1,0 +1,9 @@
+Display Name,Schema Name,Type,Development Default,Purpose
+DQI Max Rows,dqi_MaxRows,Number,1000,Maximum data rows accepted per file
+DQI Retention Days,dqi_RetentionDays,Number,90,Proposed file and row retention
+DQI Critical SLA Days,dqi_CriticalSlaDays,Number,1,Critical due-date offset
+DQI High SLA Days,dqi_HighSlaDays,Number,3,High due-date offset
+DQI Medium SLA Days,dqi_MediumSlaDays,Number,7,Medium due-date offset
+DQI Low SLA Days,dqi_LowSlaDays,Number,14,Low due-date offset
+DQI Support Email,dqi_SupportEmail,Text,support@example.com,Safe support contact
+DQI Power BI Report URL,dqi_PowerBIReportUrl,Text,,Published report link used by the app

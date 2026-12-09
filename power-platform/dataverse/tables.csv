@@ -1,0 +1,10 @@
+Display Name,Recommended Schema Name,Ownership,Purpose,Primary Name
+DQI Dataset,dqi_dataset,User or team,Dataset file metadata lifecycle totals and score,Dataset Name
+DQI Data Row,dqi_datarow,User or team,Typed Customer Master source row,Row Display Name
+DQI Quality Rule,dqi_qualityrule,Organization,Configurable rule catalogue,Name
+DQI Issue,dqi_issue,User or team,Automatic or manual defect and remediation state,Title
+DQI Remediation Action,dqi_remediationaction,User or team,Business action audit trail,Action Name
+DQI Data Owner,dqi_dataowner,Organization,Approved active owner mapping,Display Name
+DQI Reference Value,dqi_referencevalue,Organization,Allowed country and future lists,Display Value
+DQI Duplicate Key,dqi_duplicatekey,Organization,Dataset plus normalized key registry,Composite Key
+DQI Processing Run,dqi_processingrun,User or team,Execution status counts stage and errors,Run Number

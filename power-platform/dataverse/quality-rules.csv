@@ -1,0 +1,10 @@
+Rule Code,Name,Dataset Type,Dimension,Target Field,Rule Type,Severity,Weight,Error Message,Enabled,Evaluation Order
+DQ-R001,Customer ID required,Customer Master,Completeness,CustomerID,Required,Critical,15,Customer ID is required,Yes,1
+DQ-R002,Customer name required,Customer Master,Completeness,CustomerName,Required,High,10,Customer name is required,Yes,2
+DQ-R003,Email required,Customer Master,Completeness,Email,Required,High,10,Email is required,Yes,3
+DQ-R004,Email basic format,Customer Master,Validity,Email,EmailFormat,High,15,Email must use a basic local@domain.tld format,Yes,4
+DQ-R005,Customer ID unique,Customer Master,Uniqueness,CustomerID,Duplicate,Critical,20,Customer ID is duplicated within this dataset,Yes,5
+DQ-R006,Country allowed,Customer Master,Validity,Country,AllowedValue,Medium,10,Country is not in the active reference list,Yes,6
+DQ-R007,Owner active,Customer Master,Ownership,OwnerEmail,OwnerExists,High,10,"Owner email is blank, unknown, or inactive",Yes,7
+DQ-R008,Created date valid,Customer Master,Timeliness,CreatedDate,Date,Medium,5,Created date must be yyyy-MM-dd and not in the future,Yes,8
+DQ-R009,Phone basic format,Customer Master,Validity,Phone,PhoneFormat,Low,5,Phone must contain 7-15 digits after common separators are removed,Yes,9
