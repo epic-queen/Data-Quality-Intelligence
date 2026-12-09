@@ -5,12 +5,7 @@ The Data Quality Intelligence Platform ✅ is a zero-third-party-dependency loca
 
 
 
-Steps of execution:
-
-
-1.Extract the new ZIP into a fresh folder.
-2.Open the extracted dqi-platform folder.
-3.open cmd in that path
+open cmd in that path
 Run:
 python app.py
 
